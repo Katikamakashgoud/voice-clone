@@ -1,0 +1,56 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# ---- Virtual environment ----
+venv/
+env/
+.venv/
+ENV/
+
+# ---- IDE & Editor files ----
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ---- Jupyter notebooks ----
+.ipynb_checkpoints/
+
+# ---- Model files / large data ----
+*.h5
+*.pkl
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.joblib
+
+# ---- Logs / Outputs ----
+logs/
+*.log
+*.out
+*.err
+
+# ---- Cache & temp ----
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+.cache/
+__pycache__/
+*.egg-info/
+
+# ---- Environment / secrets ----
+.env
+*.json
+*.yaml
+*.yml
+
+# ---- Build / dist ----
+build/
+dist/
+*.egg
